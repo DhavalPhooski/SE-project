@@ -1,7 +1,7 @@
 
 function changeStyle(){
   const h1Tag = document.querySelector(".h1Tag");
-  h1Tag.style.color = (h1Tag.style.color === "white") ? "yellow" : "white";
+  h1Tag.classList.toggle("yellowText");
 }
 
 /* ----------------------------------------------Main Project---------------------------------------------- */

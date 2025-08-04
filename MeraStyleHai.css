@@ -8,8 +8,11 @@ body{
 .HelloWorldContainer{
     border:4px dotted red;
 }
-.h1Tag{
-    color: white;
+.h1Tag {
+  color: white;
+}
+.h1Tag.yellowText {
+  color: yellow;
 }
 
 
